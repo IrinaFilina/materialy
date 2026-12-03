@@ -13,3 +13,9 @@
 #      Položek: 4
 
 cenik = {"pivo": 45, "víno": 60, "džus": 35, "voda": 20}
+print(cenik["voda"])
+cenik["cola"] = 40
+cenik["pivo"] = cenik["pivo"] + 5
+del cenik["voda"]
+print (cenik)
+print("Polozek celkem:", len(cenik))

@@ -20,3 +20,19 @@
 #      Eva: 777 555 666
 
 telefony = {"Anna": "602 111 222", "Petra": "731 333 444"}
+print(telefony)
+seznamzadanychjmen = []
+
+while True:
+    jmeno = input("Zadej jmeno:").strip().lower()
+    if jmeno == "konec":
+        break
+    if jmeno == "":
+            continue
+    if jmeno in telefony:
+         print(f"Cislo: {jmeno}", telefony[jmeno])
+    else:
+         print("Cislo nemame v seznamu")
+         telefony = [jmeno]
+
+print(telefony)
