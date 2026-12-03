@@ -21,3 +21,17 @@ MORSE = {
     "u": "..-", "v": "...-", "w": ".--", "x": "-..-", "y": "-.--",
     "z": "--..",
 }
+
+
+def do_morseovky (text):
+    prelozeny = []
+    for pismeno in text.lower():
+        if pismeno == " ":
+          prelozeny.append("/")
+        elif pismeno in MORSE:
+          prelozeny.append(MORSE[pismeno])
+        else:
+          prelozeny.append("?") 
+    return " ".join(prelozeny)
+
+print(do_morseovky ("Ahoj Petro"))

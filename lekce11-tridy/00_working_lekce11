@@ -1,0 +1,23 @@
+print(type((1,2)))
+
+vojtovo_jmeno = "Vojtech"
+vojtuv_vek = 34
+
+osoba = {"jmeno": vojtovo_jmeno, "vek": vojtuv_vek}
+
+def predstaveni(osoba):
+    print("Jmenuji se", osoba['jmeno'])
+
+#predstaveni(osoba)
+#vojtovo_jmeno.upper()
+
+class Osoba:
+    def __init__(self, jmeno, datum, pohlavi, hmotnost):
+        self.jmeno = jmeno
+        self.datum = datum
+        self.pohlavi = pohlavi
+        self.hmotnost = hmotnost
+
+platon = Osoba("Platon", "21.1.2025", "M", 3770)
+print(platon.jmeno)
+print(platon.datum)

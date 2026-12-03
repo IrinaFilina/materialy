@@ -10,9 +10,9 @@
 #      603 987 654
 
 class Kontakt:
-    def _init_(jmeno, telefon):
+    def __init__(self, jmeno, telefon):
         self.jmeno = jmeno
-        telefon = telefon
+        self.telefon = telefon
 
 
 anna = Kontakt("Anna Nová", "777 123 456")

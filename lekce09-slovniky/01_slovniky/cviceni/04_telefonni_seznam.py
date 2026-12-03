@@ -21,7 +21,6 @@
 
 telefony = {"Anna": "602 111 222", "Petra": "731 333 444"}
 print(telefony)
-seznamzadanychjmen = []
 
 while True:
     jmeno = input("Zadej jmeno:").strip().lower()
@@ -29,10 +28,10 @@ while True:
         break
     if jmeno == "":
             continue
+    jmeno = jmeno.title()
     if jmeno in telefony:
-         print(f"Cislo: {jmeno}", telefony[jmeno])
+         print(f"Cislo: {jmeno} - ", telefony[jmeno])
     else:
          print("Cislo nemame v seznamu")
-         telefony = [jmeno]
-
+         telefony[jmeno] = input("Číslo: ").strip()
 print(telefony)

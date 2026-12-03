@@ -23,3 +23,16 @@ slovnik = {
     "maso": "meat",
     "a": "and",
 }
+
+def preloz (veta, slovnik):
+    prelozena = []
+    for slovo in veta.lower().split():
+        if slovo in slovnik:
+             prelozena.append(slovnik[slovo])
+        else:
+             prelozena.append(slovo)
+    return " ".join(prelozena)
+
+
+veta = input("Zadej vetu:")
+print(preloz(veta,slovnik))

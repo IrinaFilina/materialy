@@ -15,12 +15,12 @@ class Ucet:
 
 anna = Ucet("Anna", 1000)
 
-print(type("5"))                    #
-print(type(5 / 2))                  #
-print(type(("Anna", 34)))           #
-print(type("Anna Nová".split()))    #
-print(type("42".isdigit()))         #
-print(type(None))                   #
-print(type(anna))                   #
-print(type(anna.majitel))           #
-print(type(anna.zustatek))          #
+print(type("5"))                    # str
+print(type(5 / 2))                  # float
+print(type(("Anna", 34)))           # tuple
+print(type("Anna Nová".split()))    # list
+print(type("42".isdigit()))         # boolin
+print(type(None))                   # none
+print(type(anna))                   # trida
+print(type(anna.majitel))           # instance str
+print(type(anna.zustatek))          # instance int
