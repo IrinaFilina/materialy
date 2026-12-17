@@ -3,25 +3,6 @@
 
 # Třída Tvar je hotová. Umí se vypsat, ale obsah obecného tvaru nezná,
 # a tak vrací 0.
-#
-#    Napiš dva potomky třídy Tvar:
-#    - Obdelnik dostane šířku a výšku. Ve svém __init__ zavolá
-#      super().__init__("obdélník") a pak si uloží šířku a výšku,
-#    - Kruh dostane poloměr. Rodiči předá název "kruh".
-#
-#    Oba potomci přepíšou metodu obsah. Obsah kruhu je 3.14 krát
-#    poloměr krát poloměr. __str__ nepřepisuj.
-#
-#    Vytvoř seznam tvarů a každý vypiš:
-#
-#      tvar: obsah 0.00
-#      obdélník: obsah 12.00
-#      kruh: obsah 78.50
-#
-#    Seznam obsahuje Tvar(), Obdelnik(3, 4) a Kruh(5).
-#
-#    Všimni si, že __str__ je napsaný jen v Tvar, a přesto vypíše
-#    u každého tvaru správný obsah. Proč?
 
 class Tvar:
     def __init__(self, nazev="tvar"):
@@ -32,3 +13,47 @@ class Tvar:
 
     def obsah(self):
         return 0
+#
+#    Napiš dva potomky třídy Tvar:
+#    - Obdelnik dostane šířku a výšku. Ve svém __init__ zavolá
+#      super().__init__("obdélník") a pak si uloží šířku a výšku,
+#
+class Obdelnik(Tvar):
+    def __init__(self, sirka, vyska):
+        super().__init__("obdélník")
+        self.sirka = sirka
+        self.vyska = vyska
+
+    def obsah(self):
+        return self.sirka * self.vyska
+#
+#    - Kruh dostane poloměr. Rodiči předá název "kruh".
+#
+class Kruh(Tvar):
+    def __init__(self, polomer):
+        super().__init__("kruh")
+        self.polomer = polomer
+
+    def obsah(self):
+        return self.polomer * self.polomer * 3.14
+
+#    Oba potomci přepíšou metodu obsah. Obsah kruhu je 3.14 krát
+#    poloměr krát poloměr. __str__ nepřepisuj.
+#
+#    Vytvoř seznam tvarů a každý vypiš:
+
+#
+#      tvar: obsah 0.00
+#      obdélník: obsah 12.00
+#      kruh: obsah 78.50
+#
+#    Seznam obsahuje Tvar(), Obdelnik(3, 4) a Kruh(5).
+tvary = [Tvar(), Obdelnik(3, 4), Kruh(5)]
+
+for tvar in tvary:
+    print(tvar)
+#
+#    Všimni si, že __str__ je napsaný jen v Tvar, a přesto vypíše
+#    u každého tvaru správný obsah. Proč?
+
+

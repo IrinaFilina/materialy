@@ -30,11 +30,11 @@ class Kolo(Vozidlo):
 fabia = Auto("Fabia")
 favorit = Kolo("Favorit")
 
-fabia.jed(100)                          # 1 ?
-favorit.jed(20)                         # 2 ?
-fabia.jed(50)                           # 3 ?
-fabia.zatrub()                          # 4 ?
-favorit.zazvon()                        # 5 ?
-print(isinstance(favorit, Vozidlo))     # 6 ?
-print(isinstance(favorit, Auto))        # 7 ?
-# favorit.zatrub()                      # 8 ?
+fabia.jed(100)                          # 1 Fabia: celkem 100 km
+favorit.jed(20)                         # 2 Favorit: celkem 20 km
+fabia.jed(50)                           # 3 Fabia: celkem 150 km
+fabia.zatrub()                          # 4 Fabia: Tú tú!
+favorit.zazvon()                        # 5 Favorit: Crrr!"
+print(isinstance(favorit, Vozidlo))     # 6 True
+print(isinstance(favorit, Auto))        # 7 False
+favorit.zatrub()                        # 8 spadne, 'Kolo' object has no attribute 'zatrub'

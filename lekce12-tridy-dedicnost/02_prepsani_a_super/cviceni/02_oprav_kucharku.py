@@ -24,7 +24,7 @@ class Osoba:
         self.energie = min(100, self.energie + kolik)
 
 
-class Kucharka(osoba):
+class Kucharka(Osoba):
     def __init__(self, jmeno, porce):
         super().__init__()
         self.porce = porce

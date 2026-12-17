@@ -16,8 +16,7 @@
 #      Hana (hana@example.com)
 #      Zpráva pro hana@example.com: Máš nové úkoly k opravě.
 #      Hana opravila 2 úkoly.
-
-class Studentka:
+class Osoba:
     def __init__(self, jmeno, email):
         self.jmeno = jmeno
         self.email = email
@@ -27,21 +26,13 @@ class Studentka:
 
     def posli_zpravu(self, text):
         print(f"Zpráva pro {self.email}: {text}")
+
+class Studentka(Osoba):
 
     def odevzdej_ukol(self, cislo):
         print(f"{self.jmeno} odevzdala úkol {cislo}.")
 
-
-class Lektorka:
-    def __init__(self, jmeno, email):
-        self.jmeno = jmeno
-        self.email = email
-
-    def __str__(self):
-        return f"{self.jmeno} ({self.email})"
-
-    def posli_zpravu(self, text):
-        print(f"Zpráva pro {self.email}: {text}")
+class Lektorka(Osoba):
 
     def oprav_ukoly(self, kolik):
         print(f"{self.jmeno} opravila {kolik} úkoly.")
